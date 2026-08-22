@@ -70,6 +70,7 @@ export YOUTUBE_API_KEY=your_api_key_here
 # Build and run the application
 mvn spring-boot:run
 ```
+For this project i have made `.env` file in backend directory and configured the SpringBootApplication instance to load the `.env` file's contents. 
 
 The backend will start on `http://localhost:8080`
 
